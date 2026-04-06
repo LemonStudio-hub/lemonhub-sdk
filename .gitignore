@@ -1,0 +1,9 @@
+node_modules/
+dist-sdk/
+*.tgz
+*.log
+.DS_Store
+.env
+.env.*
+.idea/
+.vscode/
